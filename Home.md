@@ -4,6 +4,5 @@ Welcome to the fieldstats wiki!
 
 * ~~merge with lmoe's PR~~
 * ~~add node's rank to output~~
+* ~~create an option to include multiple nodenames and sum up everything~~
 * visualize output in grafana
-* create an option to include multiple nodenames and sum up everything
-* add support to give script the nodeName as parameter
